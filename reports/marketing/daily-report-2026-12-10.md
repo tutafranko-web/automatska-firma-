@@ -141,7 +141,7 @@ S jednim razgovorom.
 ## Izvori
 
 - [AI koristi 62% hrvatskih tvrtki, samo 16% ima strategiju — Quasa](https://quasa.io/hr/media/ai-koristi-62-hrvatskih-tvrtki-ali-samo-16-ima-ili-gradi-strategiju)
-- [Business Innovation Sprint — tportal.hr](https://www.tportal.hr/biznis/clanak/ai-je-doban-za-biznis-ali-tesko-ga-je-uvesti-pokrenut-mentorski-program-za-pomoc-poduzetnicima-20260611)
+- [Business Innovation Sprint — tportal.hr](https://www.tportal.hr/biznis/clanak/ai-je-dobar-za-biznis-ali-tesko-ga-je-uvesti-pokrenut-mentorski-program-za-pomoc-poduzetnicima-20260611)
 - [HUP AI B2B Barometar 2025](https://www.hup.hr/EasyEdit/UserFiles/2025/hup-ict/hup-ai-b2b-2025.pdf)
 - [Hrvatska ozbiljno zaostaje u primjeni AI — Novi list](https://www.novilist.hr/novosti/hrvatska-ozbiljno-zaostaje-u-primjeni-umjetne-inteligencije-strucnjak-tumaci-kljucne-razloge-i-zasto-je-to-opasno/)
 - [AI by industry 2026 — Hackernoon HR](https://hackernoon.com/lang/hr/ai-by-industry-how-every-sector-is-using-ai-in-2026)
