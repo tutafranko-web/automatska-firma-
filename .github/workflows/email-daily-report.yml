@@ -1,0 +1,53 @@
+name: Email Daily Marketing Report
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'reports/marketing/daily-report-*.md'
+
+jobs:
+  send-email:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Get latest report filename
+        id: report
+        run: |
+          REPORT=$(ls reports/marketing/daily-report-*.md | sort | tail -1)
+          echo "file=$REPORT" >> $GITHUB_OUTPUT
+          echo "name=$(basename $REPORT)" >> $GITHUB_OUTPUT
+
+      - name: Read report content
+        id: content
+        run: |
+          BODY=$(cat "${{ steps.report.outputs.file }}")
+          echo "body<<EOF" >> $GITHUB_OUTPUT
+          echo "$BODY" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+
+      - name: Send email
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 587
+          username: ${{ secrets.GMAIL_USER }}
+          password: ${{ secrets.GMAIL_APP_PASSWORD }}
+          subject: "📊 Opsis Dalmatia — Dnevni Marketing Report (${{ steps.report.outputs.name }})"
+          to: opsisdalmatia@gmail.com
+          from: Opsis Dalmatia Bot <${{ secrets.GMAIL_USER }}>
+          body: |
+            Dnevni marketing report je spreman.
+
+            ---
+
+            ${{ steps.content.outputs.body }}
+
+            ---
+            Opsis Dalmatia AI Marketing Automation
+            opsisdalmatia.com/besplatna-konzultacija
+          content_type: text/plain
