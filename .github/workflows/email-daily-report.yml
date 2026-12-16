@@ -6,49 +6,50 @@ on:
       - main
     paths:
       - 'reports/marketing/daily-report-*.md'
-  workflow_dispatch:
 
 jobs:
   send-email:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repo
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Get latest report filename
+      - name: Get report filename
         id: report
         run: |
-          REPORT=$(ls reports/marketing/daily-report-*.md | sort | tail -1)
-          echo "file=$REPORT" >> $GITHUB_OUTPUT
-          echo "name=$(basename $REPORT)" >> $GITHUB_OUTPUT
+          FILE=$(git diff --name-only HEAD~1 HEAD -- 'reports/marketing/daily-report-*.md' | head -1)
+          echo "file=$FILE" >> $GITHUB_OUTPUT
+          echo "date=$(date +'%d. %m. %Y.')" >> $GITHUB_OUTPUT
 
-      - name: Read report content
-        id: content
+      - name: Convert Markdown to HTML
+        id: html
         run: |
-          BODY=$(cat "${{ steps.report.outputs.file }}")
-          echo "body<<EOF" >> $GITHUB_OUTPUT
-          echo "$BODY" >> $GITHUB_OUTPUT
-          echo "EOF" >> $GITHUB_OUTPUT
+          FILE="${{ steps.report.outputs.file }}"
+          if [ -z "$FILE" ] || [ ! -f "$FILE" ]; then
+            echo "No report file found, skipping."
+            exit 0
+          fi
+          # Install pandoc for markdown -> html conversion
+          sudo apt-get install -y pandoc -q
+          pandoc "$FILE" -o /tmp/report.html --standalone \
+            --metadata title="Opsis Dalmatia — Dnevni Marketing Report" \
+            --css=https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown.min.css
+          echo "html_file=/tmp/report.html" >> $GITHUB_OUTPUT
 
-      - name: Send email
+      - name: Send Email
+        if: steps.report.outputs.file != ''
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
-          server_port: 587
-          username: ${{ secrets.GMAIL_USER }}
-          password: ${{ secrets.GMAIL_APP_PASSWORD }}
-          subject: "📊 Opsis Dalmatia — Dnevni Marketing Report (${{ steps.report.outputs.name }})"
-          to: opsisdalmatia@gmail.com
-          from: Opsis Dalmatia Bot <${{ secrets.GMAIL_USER }}>
-          body: |
-            Dnevni marketing report je spreman.
-
-            ---
-
-            ${{ steps.content.outputs.body }}
-
-            ---
-            Opsis Dalmatia AI Marketing Automation
-            opsisdalmatia.com/besplatna-konzultacija
-          content_type: text/plain
+          server_port: 465
+          secure: true
+          username: ${{ secrets.MAIL_USERNAME }}
+          password: ${{ secrets.MAIL_PASSWORD }}
+          subject: "📊 Opsis Dalmatia — Dnevni Marketing Report (${{ steps.report.outputs.date }})"
+          to: tutafranko@gmail.com
+          from: Opsis Dalmatia Marketing <${{ secrets.MAIL_USERNAME }}>
+          html_body: file:///tmp/report.html
+          attachments: ${{ steps.report.outputs.file }}
+          ignore_cert: false
+          convert_markdown: true
+          priority: normal
