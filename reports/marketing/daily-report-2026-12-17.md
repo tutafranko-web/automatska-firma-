@@ -1,50 +1,92 @@
 # Dnevni Marketing Report — Opsis Dalmatia
-**Datum:** 17. prosinca 2026.
+**Datum:** 17. prosinca 2026. (srijeda)
 **Agencija:** Opsis Dalmatia — AI Digital Agency Split
-**Web:** opsisdalmatia.com
+**Web:** opsisdalmatia.com | CTA: **opsisdalmatia.com/besplatna-konzultacija**
 
 ---
 
-## 1. Trending AI Teme u Hrvatskoj (prosinac 2026.)
+## 🔥 Trending AI Teme u Hrvatskoj (danas)
 
-### Nacionalni plan za AI do 2032.
-Ministarstvo pravosuđa, uprave i digitalne transformacije predstavilo je nacrt Nacionalnog plana razvoja AI do 2032. (javna konzultacija u tijeku od listopada 2026.). Plan pokriva digitalne kompetencije, računalnu infrastrukturu i sigurno korištenje AI-ja.
+| Tema | Važnost | Relevantnost za Opsis |
+|------|---------|----------------------|
+| Nacionalni plan AI do 2032. — javna konzultacija | 🔴 Visoka | Pozicioniranje kao ekspert |
+| 62% tvrtki koristi AI, samo 16% ima strategiju | 🔴 Visoka | Direktni klijent segment |
+| Digitalni vaučeri 40M EUR — 2026. natječaji | 🔴 Visoka | Implementacijski partner |
+| EIB + HNB konferencija: AI-spremno gospodarstvo | 🟡 Srednja | PR i edukativni sadržaj |
+| AI agenti zamjenjuju asistente — trend automatizacije | 🔴 Visoka | Core usluga Opsis |
 
-### Niska strategijska primjena u tvrtkama
-Prema B2B AI barometru (rujan 2026.): **62% hrvatskih tvrtki koristi AI**, ali samo **16% ima ili gradi strategiju**. 70% poduzeća ne vidi AI kao prioritet — to je jasna tržišna priika za Opsis Dalmatia.
+---
+
+## 🏛️ Državne Vijesti i EU Regulativa
+
+### EU AI Act — primjena od 2. kolovoza 2026.
+- **Status:** EU AI Act je direktno primjenjiv (bez transpozicije) od 02.08.2026.
+- **Za tvrtke u HR:** Svaka tvrtka koja koristi AI sustave visoko rizičnih kategorija mora biti usklađena
+- **Kazne:** Do 35 milijuna EUR ili 7% globalnog godišnjeg prihoda
+- **Nadležno tijelo HR:** Ministarstvo pravosuđa, uprave i digitalne transformacije
+- **Priika za Opsis:** Ponuditi AI compliance audit kao uslugu — tvrtke to ne znaju napraviti same
 
 ### Digitalni vaučeri 2026.
-Novi natječaji za digitalne vaučere vrijedne gotovo **40 milijuna eura** dostupni su za 2026. godinu — izravna potpora za digitalizaciju malih poduzeća.
-
-### Zaostajanje za EU
-Hrvatska troši **320 EUR po stanovniku za AI** (EU prosjek: 574 EUR). EIB i HNB organizirali su konferenciju o financiranju i vještinama za AI-spremno gospodarstvo.
-
-### AI agenti i automatizacija procesa
-Trend prelaska s AI asistenata (koji predlažu sadržaj) na **AI agente koji autonomno izvršavaju zadatke** — chatboti, voice agenti, automatizacija tijekova rada. Primjena raste posebno u turizmu, ugostiteljstvu i maloprodaji.
+- **Iznos:** Gotovo 40 milijuna EUR dostupno za digitalizaciju SME
+- **Rok:** Natječaji aktivni — provjeriti na strukturnifondovi.hr
+- **Akcija:** Pozicionirati Opsis kao certificiranog implementatora
 
 ---
 
-## 2. Tri Konkretne Preporuke za Danas
+## 🌐 Web Stranice — Ograničenja i Propisi (2026.)
 
-### Preporuka 1: Ciljaj "AI-curious" segement — tvrtke koje koriste ali nemaju strategiju
-**Zašto:** 62% tvrtki koristi AI, ali samo 16% ima strategiju. To je 46% tvrtki koje troše novac bez plana — idealni klijenti za konzultantski onboarding.
-**Akcija:** Objavi LinkedIn post koji direktno proziva ovaj jaz. Ponudi **besplatnu 30-minutnu konzultaciju** za audit AI strategije.
+### Obavezne usklađenosti za HR web stranice:
 
-### Preporuka 2: Pozicioniraj se uz digitalne vaučere kao implementacijski partner
-**Zašto:** 40M EUR vaučera dostupno je za digitalizaciju, ali tvrtke ne znaju gdje početi.
-**Akcija:** Pripremi kratki vodič "Kako iskoristiti digitalne vaučere za AI" i podijeli na LinkedInu. Pozicionira Opsis Dalmatia kao eksperta koji zna i tehnologiju i fondove.
+| Propis | Rok | Kazna | Status u HR |
+|--------|-----|-------|------------|
+| **GDPR** (cookie consent, podaci) | Aktivan | Do 20M EUR | Većina SME nije usklađena |
+| **EU Accessibility Act** (dostupnost weba) | 28.06.2025. | Tužbe + novčane kazne | ~60% HR weba nije usklađeno |
+| **EU AI Act** — AI na web stranicama | 02.08.2026. | Do 35M EUR | Uglavnom nepoznato tvrtkama |
+| **Digital Services Act** | 17.02.2024. | Do 6% prihoda | Primjenjivo za veće platforme |
+| **ePrivacy** (direktiva o kolačićima) | Aktivan | Upozorenja AZOP-a | Česti prekršaji |
 
-### Preporuka 3: Kratki video-testimonial ili case study s domaćim klijentom
-**Zašto:** 94% tvrtki smatra da je regulatorni AI okvir nejasan — edukativni sadržaj gradi povjerenje.
-**Akcija:** Ako imaš postojećeg klijenta, napiši/snimi case study: "Kako smo [tvrtki X] smanjili administrativni posao za 40% s AI automatizacijom." Objavi na LinkedInu s reachom na lokalne poduzetnike.
-
----
-
-## 3. LinkedIn Postovi
+**Priika za Opsis:** Web audit + AI compliance paket kao usluga. Svaka tvrtka s web stranicom koja koristi AI chat, forme, analytics je potencijalni klijent.
 
 ---
 
-### POST 1 — Problem/Rješenje format
+## 📋 3 Konkretne Preporuke za Danas
+
+### 1. Targetiraj "AI-curious bez strategije" segment
+**Akcija:** LinkedIn post koji direktno adresira 46% tvrtki koje koriste AI ali nemaju plan. Ponudi besplatni 30-min audit.
+**Cilj:** 3-5 novih upita ovaj tjedan
+
+### 2. EU AI Act compliance kao nova usluga — announce danas
+**Akcija:** Kratki post: "Od kolovoza 2026. EU AI Act se primjenjuje u HR. Je li vaša tvrtka usklađena?" + link na besplatnu konzultaciju
+**Cilj:** Pozicioniranje kao compliance ekspert, diferenciacija od konkurencije
+
+### 3. Pripremi pitch za digitalne vaučere
+**Akcija:** Napiši 1-pager "Kako iskoristiti digitalne vaučere za AI implementaciju" i share na LinkedInu
+**Cilj:** Generirati leads od poduzetnika koji aktivno traže fondove
+
+---
+
+## 🎯 Outbound — 5 Tvrtki za Kontakt Danas
+
+*(Sektori s visokim potencijalom za AI automatizaciju u Dalmaciji/HR)*
+
+| # | Sektor | Problem koji rješavamo | Poruka |
+|---|--------|----------------------|--------|
+| 1 | **Turistička agencija / villa rental** | Ručno odgovaranje na 100+ upita dnevno | "AI asistent koji odgovara gostima 24/7 i automatski šalje ponude" |
+| 2 | **Računovodstveni ured** | Ručno unošenje dokumentacije, izvještaji | "Automatizacija unosa računa i generiranje izvještaja" |
+| 3 | **Stomatološka ordinacija** | Zakazivanje, podsjetnici, follow-up pacijenata | "AI scheduling + automatski SMS podsjetnici" |
+| 4 | **Gradnja / nekretnine** | Lead management, follow-up kupaca | "CRM automatizacija + AI za kvalifikaciju leadova" |
+| 5 | **E-commerce (lokalni webshop)** | Korisnička podrška, opisi proizvoda, marketig | "AI za customer support + generiranje sadržaja" |
+
+**Template poruka za outreach:**
+> "Pozdrav [ime], vidio sam da imate [X problem]. U Opsis Dalmatia pomoglo smo sličnim tvrtkama automatizirati to za [Y rezultat]. Imate li 20 minuta ovaj tjedan? opsisdalmatia.com/besplatna-konzultacija"
+
+---
+
+## ✍️ LinkedIn Postovi (gotovi za objavu)
+
+---
+
+### POST 1 — Problem/Rješenje
 
 **Hook:**
 62% hrvatskih tvrtki koristi AI.
@@ -76,55 +118,63 @@ Povećajte svoje prihode i smanjite stres. 💙
 
 #ArtificijelnInteligencija #DigitalizacijaHrvatska #PoslovniRazvoj #AIStrategija #Poduzetništvo #Split #Dalmacija #OpsisD
 
+**Predviđeni engagement:** 🟢 Visok (provokativna statistika + identifikacija s problemom)
+
 ---
 
-### POST 2 — Edukativni/Trend format
+### POST 2 — Regulativa/Hitnost
 
 **Hook:**
-Hrvatska dobiva 40 milijuna eura za digitalizaciju malih tvrtki.
-Znate li kako to iskoristiti za AI? 👇
+Od kolovoza 2026. EU zakon o AI vrijedi i u Hrvatskoj.
+Znate li što to znači za vašu tvrtku? ⚠️
 
-Ministarstvo je raspisalo nove natječaje za digitalne vaučere.
-Na papiru — odlična vijest.
-U praksi — većina poduzetnika ne zna gdje početi.
+EU AI Act je stupio na snagu.
 
-Evo 3 stvari koje tvrtka treba imati PRIJE nego aplicira:
+Svaka tvrtka koja koristi AI — chatbot na webu, automatske odluke, preporuke — mora biti usklađena.
 
-1️⃣ **Jasan problem koji AI rješava**
-Ne "htjeli bismo koristiti AI" — nego "gubimo 20h tjedno na ručno unošenje podataka"
+Kazne? Do 35 milijuna eura ili 7% godišnjeg prihoda.
 
-2️⃣ **Implementacijskog partnera koji zna i AI i fondove**
-Vaučer pokriva troškove, ali netko mora znati što se kupuje
+Ali evo što je još interesantnije:
+94% hrvatskih tvrtki ne zna što ovaj zakon od njih traži.
 
-3️⃣ **Plan mjerenja rezultata**
-Bez KPI-eva nema dokazivanja uspjeha — a bez dokazivanja uspjeha nema sljedećeg projekta
+Mi u Opsis Dalmatia radimo besplatni 30-minutni AI compliance pregled:
+✅ Pregledamo koje AI alate koristite
+✅ Identificiramo rizike
+✅ Damo vam konkretan plan usklađivanja
 
-Upravo ovako radimo s klijentima u Opsis Dalmatia.
+Nema skrivenih troškova. Nema prodajnog pritiska.
 
-Prošli tjedan smo jednom dalmatinskom ugostitelju pomogli automatizirati rezervacije, odgovore gostima i tjedne izvještaje — sve s jednim AI alatom.
-
-Rezultat: 15 sati manje administrativnog posla tjedno.
-
-Ako imate tvrtku u Dalmaciji ili Hrvatskoj i zanima vas kako iskoristiti AI (i potencijalno fondove za to) — nazovite nas.
+Samo jasna slika gdje stojite.
 
 **opsisdalmatia.com/besplatna-konzultacija**
 
 Povećajte svoje prihode i smanjite stres. 🚀
 
-#DigitalniVaucer #AIAutomatizacija #MalaTvrtka #Poduzetništvo #DigitalizacijaHrvatska #Dalmacija #Split #AIHrvatska #OpsisD
+#EUAIAct #AIUsklađenost #DigitalizacijaHrvatska #Poduzetništvo #AIHrvatska #Split #Dalmacija #OpsisD
+
+**Predviđeni engagement:** 🟡 Srednji-visok (fear + rješenje = klikovi)
 
 ---
 
-## Metrika za praćenje
+## 📊 Metrike i Ciljevi
 
-| KPI | Cilj |
-|-----|------|
-| Upiti/mj. | 80 |
-| LinkedIn reach (post) | 500+ |
-| CTR na besplatnu konzultaciju | 2-5% |
-| Konverzija konzultacija u klijente | 20-30% |
+| KPI | Ciljna vrijednost | Ova sedmica |
+|-----|-----------------|-------------|
+| Upiti/mj. | 80 | — |
+| LinkedIn impressions/post | 500+ | — |
+| CTR → konzultacija | 2-5% | — |
+| Outbound odgovori | 1-2/dan | — |
+| Konverzija konzult.→klijent | 20-30% | — |
+
+---
+
+## 🏆 Tjedni Fokus
+
+**Sektor:** Turizam i ugostiteljstvo (prosinac = off-season planiranje za sezonu 2027.)
+**Poruka:** "Pripremite se za sezonu 2027. s AI — dok konkurencija odmara, vi gradite prednost."
+**Format sadržaja ovaj tjedan:** Edukativni postovi + 1 case study
 
 ---
 
 *Report generiran: 17.12.2026. | Opsis Dalmatia — AI Digital Agency Split*
-*Izvori: EIB, Dnevnik.hr, Quasa.io B2B AI Barometar, HUP ICT, tportal.hr*
+*Izvori: EIB, Dnevnik.hr B2B AI Barometar, EU AI Act portal, HUP ICT, regulations.ai/eu-ai-act/croatia*
