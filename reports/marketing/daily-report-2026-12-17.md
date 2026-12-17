@@ -1,5 +1,5 @@
 # Dnevni Marketing Report — Opsis Dalmatia
-**Datum:** 17. prosinca 2026. (srijeda)
+**Datum:** 17. prosinca 2026. (četvrtak)
 **Agencija:** Opsis Dalmatia — AI Digital Agency Split
 **Web:** opsisdalmatia.com | CTA: **opsisdalmatia.com/besplatna-konzultacija**
 
@@ -116,7 +116,7 @@ Besplatna konzultacija: **opsisdalmatia.com/besplatna-konzultacija**
 
 Povećajte svoje prihode i smanjite stres. 💙
 
-#ArtificijelnInteligencija #DigitalizacijaHrvatska #PoslovniRazvoj #AIStrategija #Poduzetništvo #Split #Dalmacija #OpsisD
+#ArtificijalnaInteligencija #DigitalizacijaHrvatska #PoslovniRazvoj #AIStrategija #Poduzetništvo #Split #Dalmacija #OpsisDalmatia
 
 **Predviđeni engagement:** 🟢 Visok (provokativna statistika + identifikacija s problemom)
 
@@ -130,12 +130,12 @@ Znate li što to znači za vašu tvrtku? ⚠️
 
 EU AI Act je stupio na snagu.
 
-Svaka tvrtka koja koristi AI — chatbot na webu, automatske odluke, preporuke — mora biti usklađena.
+Tvrtke koje koriste AI visoko rizičnih kategorija — automatske odluke o kreditima, zapošljavanju, sigurnosnim sustavima — imaju konkretne obveze usklađivanja.
 
-Kazne? Do 35 milijuna eura ili 7% godišnjeg prihoda.
+Kazne za najozbiljnije prekršaje? Do 35 milijuna eura ili 7% godišnjeg prihoda.
 
 Ali evo što je još interesantnije:
-94% hrvatskih tvrtki ne zna što ovaj zakon od njih traži.
+Većina hrvatskih tvrtki još uvijek ne zna koje se obveze odnose na njih.
 
 Mi u Opsis Dalmatia radimo besplatni 30-minutni AI compliance pregled:
 ✅ Pregledamo koje AI alate koristite
@@ -150,7 +150,7 @@ Samo jasna slika gdje stojite.
 
 Povećajte svoje prihode i smanjite stres. 🚀
 
-#EUAIAct #AIUsklađenost #DigitalizacijaHrvatska #Poduzetništvo #AIHrvatska #Split #Dalmacija #OpsisD
+#EUAIAct #AIUsklađenost #DigitalizacijaHrvatska #Poduzetništvo #AIHrvatska #Split #Dalmacija #OpsisDalmatia
 
 **Predviđeni engagement:** 🟡 Srednji-visok (fear + rješenje = klikovi)
 
