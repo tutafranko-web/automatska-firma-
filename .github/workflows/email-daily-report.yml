@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - 'reports/marketing/daily-report-*.md'
+  workflow_dispatch:
 
 jobs:
   send-email:
@@ -13,11 +14,21 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Get report filename
         id: report
         run: |
-          FILE=$(git diff --name-only HEAD~1 HEAD -- 'reports/marketing/daily-report-*.md' | head -1)
+          FILE=""
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            FILE=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'reports/marketing/daily-report-*.md' | sort | tail -1)
+          fi
+          # Manual run, or report not in the last commit: use the newest report
+          if [ -z "$FILE" ]; then
+            FILE=$(ls -1 reports/marketing/daily-report-*.md | sort | tail -1)
+          fi
+          echo "Report: $FILE"
           echo "file=$FILE" >> $GITHUB_OUTPUT
           echo "date=$(date +'%d. %m. %Y.')" >> $GITHUB_OUTPUT
 
